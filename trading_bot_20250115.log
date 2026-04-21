@@ -1,0 +1,24 @@
+2025-01-15 10:23:41 | INFO     | binance_client | BinanceFuturesClient initialized (testnet)
+2025-01-15 10:23:41 | INFO     | cli | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop_price=None
+2025-01-15 10:23:41 | DEBUG    | binance_client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2025-01-15 10:23:41 | INFO     | orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2025-01-15 10:23:42 | DEBUG    | binance_client | RESPONSE 200 | body: {"orderId":4751839201,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-HNA2IZJP20150115102341","price":"0","avgPrice":"42318.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"42.31850","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-01-15 10:23:42 | INFO     | orders | Order placed successfully | orderId=4751839201 status=FILLED
+2025-01-15 10:23:42 | INFO     | cli | CLI completed successfully.
+2025-01-15 10:25:10 | INFO     | binance_client | BinanceFuturesClient initialized (testnet)
+2025-01-15 10:25:10 | INFO     | cli | CLI invoked | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=2250.00 stop_price=None
+2025-01-15 10:25:10 | DEBUG    | binance_client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 2250.0, 'timeInForce': 'GTC'}
+2025-01-15 10:25:10 | INFO     | orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.1 price=2250.0 stopPrice=None
+2025-01-15 10:25:11 | DEBUG    | binance_client | RESPONSE 200 | body: {"orderId":4751902847,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-HNA2IZJP20150115102510","price":"2250.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL"}
+2025-01-15 10:25:11 | INFO     | orders | Order placed successfully | orderId=4751902847 status=NEW
+2025-01-15 10:25:11 | INFO     | cli | CLI completed successfully.
+2025-01-15 10:27:55 | INFO     | binance_client | BinanceFuturesClient initialized (testnet)
+2025-01-15 10:27:55 | INFO     | cli | CLI invoked | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=None stop_price=65000
+2025-01-15 10:27:55 | DEBUG    | binance_client | REQUEST POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': 65000}
+2025-01-15 10:27:55 | INFO     | orders | Placing BUY STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=65000
+2025-01-15 10:27:56 | DEBUG    | binance_client | RESPONSE 200 | body: {"orderId":4751930192,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-HNA2IZJP20150115102755","price":"0","avgPrice":"0.00","origQty":"0.001","executedQty":"0.000","stopPrice":"65000","timeInForce":"GTC","type":"STOP_MARKET","side":"BUY"}
+2025-01-15 10:27:56 | INFO     | orders | Order placed successfully | orderId=4751930192 status=NEW
+2025-01-15 10:27:56 | INFO     | cli | CLI completed successfully.
+2025-01-15 10:30:02 | INFO     | binance_client | BinanceFuturesClient initialized (testnet)
+2025-01-15 10:30:02 | INFO     | cli | CLI invoked | symbol=INVALIDPAIR side=BUY type=MARKET qty=0.001 price=None stop_price=None
+2025-01-15 10:30:02 | ERROR    | orders | Validation failed: Invalid symbol 'INVALIDPAIR'. Expected format like BTCUSDT, ETHUSDT.
